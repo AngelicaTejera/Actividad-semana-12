@@ -1,0 +1,9 @@
+Describe en pasos simples cómo funcionaría el sistema Petición en 3 Clics.
+
+El ciudadano ingresa a la plataforma y busca si ya existe una petición sobre el problema.
+Si no la encuentra, completa un formulario con el título, la descripción y la ubicación del caso.
+El sistema revisa que la información esté completa y publica la petición.
+Los ciudadanos interesados comentan, comparten y apoyan la iniciativa.
+El sistema notifica al creador cada vez que la petición recibe nuevos apoyos.
+Al alcanzar una cantidad determinada de firmas, la plataforma prepara un informe con los datos de la petición.
+El informe puede enviarse a la entidad responsable para solicitar una respuesta.

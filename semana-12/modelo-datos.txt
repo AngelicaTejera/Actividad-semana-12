@@ -1,0 +1,18 @@
+Describe un modelo básico de datos con al menos dos entidades.
+Entidad: Causa
+- id
+- titulo
+- descripcion
+- categoria
+- fecha_creacion
+
+Sirve para almacenar la información de cada petición creada por un ciudadano, incluyendo su tema y descripción.
+
+Entidad: Comentario
+- id
+- causa_id
+- nombre_usuario
+- comentario
+- fecha
+
+Sirve para guardar las opiniones o aportes que los ciudadanos realizan sobre una causa específica, permitiendo la interacción y el debate.

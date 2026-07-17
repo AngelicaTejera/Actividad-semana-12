@@ -1,0 +1,18 @@
+Automatización: Notificación de Nuevo Lead o Registro
+1. Evento que activa la automatización
+El activador (Trigger) es un Webhook de n8n. Cuando un nuevo usuario completa un formulario en el sitio web.
+El sistema envía una solicitud POST hacia la URL del Webhook de n8n con los datos básicos del evento.
+
+2. Mensaje que se envía
+Para mantener la seguridad, el bot de Telegram enviará un mensaje informativo pero genérico.
+Diseñado solo para notificar lo que se debe revisar en el sistema:
+Ejemplo:
+- Nueva notificación de registro
+- Tipo de evento: Nuevo usuario registrado en el sistema.
+- Hora: 18:27 (hora del servidor).
+- Acción requerida: Por favor, ingresa al panel administrativo de la plataforma para visualizar los detalles del registro y gestionar la solicitud.
+
+3. Información que NO debe enviarse
+- Identificación personal: Cédulas, números de pasaporte o identificación tributaria.
+- Datos de contacto: Números de teléfono personales, correos electrónicos privados o direcciones físicas.
+- Información financiera: Datos de tarjetas de crédito, cuentas bancarias o historial de pagos.

@@ -1,0 +1,11 @@
+¿Qué aprendiste durante el curso sobre el uso de la tecnología para fortalecer la participación ciudadana y la organización comunitaria?
+Durante el curso aprendí que la tecnología puede fortalecer la participación ciudadana.
+Comprendí que las herramientas digitales facilitan la comunicación entre la comunidad y las instituciones.
+También entendí que una solución debe responder a necesidades reales de las personas.
+Aprendí la importancia de desarrollar plataformas fáciles de usar y accesibles.
+Conocí herramientas como HTML, CSS, Node.js, Git y n8n para crear proyectos tecnológicos.
+Además, comprendí el valor del trabajo colaborativo en el desarrollo de soluciones.
+La protección de los datos personales es fundamental para generar confianza.
+Asimismo, La organización comunitaria mejora cuando existen herramientas digitales eficientes.
+La tecnología debe utilizarse con responsabilidad y compromiso social.
+En conclusión, aprendí que la innovación puede contribuir a una sociedad más participativa y organizada.
